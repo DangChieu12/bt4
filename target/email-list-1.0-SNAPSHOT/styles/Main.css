@@ -1,0 +1,168 @@
+/* ----- CSS chung cho cả 2 trang ----- */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: #f3f4f6;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 2em;
+}
+
+.card {
+    background: #fff;
+    padding: 2em;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    max-width: 600px;
+    width: 100%;
+}
+
+.logo {
+    display: block;
+    margin: 0 auto 1em;
+    width: 100px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 0.5em;
+}
+
+.subtitle {
+    text-align: center;
+    color: #555;
+    margin-bottom: 2em;
+}
+
+.form label {
+    font-weight: bold;
+    margin-top: 1em;
+    display: block;
+    color: #333;
+}
+
+.form input[type="text"],
+.form input[type="email"],
+.form input[type="date"],
+.form select {
+    width: 100%;
+    padding: 0.5em;
+    margin-top: 0.3em;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1em;
+}
+
+.options {
+    margin: 0.5em 0 1em 0;
+}
+
+.options label {
+    display: block;
+    font-weight: normal;
+    margin-bottom: 0.3em;
+}
+
+.btn {
+    display: inline-block;
+    width: 100%;
+    padding: 0.8em;
+    margin-top: 1.5em;
+    font-size: 1em;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* ----- Tone xanh dương cho index.html ----- */
+.index-page h1 {
+    color: #1d4ed8;  /* xanh dương */
+}
+
+.index-page .btn {
+    background: #1d4ed8;
+    color: white;
+}
+
+.index-page .btn:hover {
+    background: #153eaa;
+}
+
+/* ----- Tone xanh lá cho thanks.jsp ----- */
+.thanks-page h1 {
+    color: #059669;  /* xanh lá */
+}
+
+.thanks-page .btn {
+    background: #059669;
+    color: white;
+}
+
+.thanks-page .btn:hover {
+    background: #047857;
+}
+
+.thanks-page .return {
+    margin-top: 1.5em;
+    background: #6c757d;
+}
+
+.thanks-page .return:hover {
+    background: #555d62;
+}
+
+.info p {
+    margin: 0.5em 0;
+    color: #333;
+}
+/* Đảm bảo rằng thẻ a có thể nhận được các thuộc tính block/flex */
+.btn.error {
+    display: flex; /* Quan trọng để flex:1 hoạt động cho thẻ a */
+    flex: 1; /* Để thẻ a chia đều không gian */
+    align-items: center;
+    justify-content: center;
+    /* Các thuộc tính khác của nút lỗi */
+    background: #FF0000; /* Ví dụ màu đỏ cho nút lỗi */
+    color: white;
+    padding: 0.8em;
+    border-radius: 6px;
+    text-decoration: none; /* Bỏ gạch chân cho link */
+    font-weight: bold;
+    font-size: 1em;
+    border: none;
+    cursor: pointer;
+}
+
+/* Các thuộc tính chung cho tất cả các nút .btn */
+.btn {
+    display: flex; /* Đảm bảo tất cả các nút đều là flex item/container */
+    align-items: center;
+    justify-content: center;
+    flex: 1; /* Chia đều chiều rộng */
+    padding: 0.8em;
+    font-size: 1em;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 0; /* Đặt lại margin-top nếu có ở đâu đó để .btn-group kiểm soát */
+}
+
+/* Group nút để tạo khoảng cách */
+.btn-group {
+    display: flex;
+    justify-content: space-between;
+    gap: 1em; /* Khoảng cách giữa các nút */
+    margin-top: 1.5em;
+}

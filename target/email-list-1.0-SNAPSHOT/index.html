@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Survey Form</title>
+    <link rel="stylesheet" href="styles/Main.css">
+</head>
+<body class="index-page">
+<div class="container">
+    <div class="card">
+        <img src="styles/image/murachlogo.jpg" alt="Murach Logo" class="logo">
+
+        <h1>Customer Survey</h1>
+        <p class="subtitle">We'd love your feedback! Please fill out this short survey.</p>
+
+        <form action="survey" method="post" class="form">
+            <input type="hidden" name="action" value="add">
+
+            <label>First Name</label>
+            <input type="text" name="firstName" required>
+
+            <label>Last Name</label>
+            <input type="text" name="lastName" required>
+
+            <label>Email</label>
+            <input type="email" name="email" required>
+
+            <label>Date of Birth</label>
+            <input type="date" name="dob">
+
+            <label>How did you hear about us?</label>
+            <div class="options">
+                <label><input type="radio" name="hearUs" value="Search engine" checked> Search engine</label>
+                <label><input type="radio" name="hearUs" value="Word of mouth"> Word of mouth</label>
+                <label><input type="radio" name="hearUs" value="Social Media"> Social Media</label>
+                <label><input type="radio" name="hearUs" value="Other"> Other</label>
+            </div>
+
+            <label>Would you like to receive announcements?</label>
+            <div class="options">
+                <label><input type="checkbox" name="announcements" value="yes_cds"> YES, new CDs & offers</label>
+                <label><input type="checkbox" name="announcements" value="yes_email"> YES, email announcements</label>
+            </div>
+
+            <label>Preferred contact method</label>
+            <select name="contactMethod">
+                <option>Email or postal mail</option>
+                <option>Email only</option>
+                <option>Postal mail only</option>
+            </select>
+
+            <div class="btn-group">
+            <button type="submit" class="btn">Submit</button>
+            <a href="error.jsp" class="btn error">Trang Báo Lỗi</a>
+</div>
+
+
+        </form>
+    </div>
+</div>
+<script>
+    // Khi tất cả các tài nguyên (bao gồm cả CSS) đã tải xong
+    window.addEventListener('load', function() {
+        // Thêm lớp 'loaded' vào thẻ body
+        document.body.classList.add('loaded');
+    });
+</script>
+</body>
+</html>
